@@ -1,15 +1,18 @@
 # sevend
 
-founder & lead developer of [afterflow](https://github.com/afterflow-gd)
+Hi, My name is prsevend, also known as sevend or flsyze. I'm a high school developer who enjoys building things for fun.
 
-## afterflow
+## Afterflow
 
-a predictive input mod for geometry dash 2.2 that fixes early clicks and makes them accurate. it runs a hidden ghost player at 240 ticks a second, tests delayed versions of every press and release against it, and holds the real input back until the tick that actually survives. built with geode, written in c++.
+**Lead Developer & Founder** of [@Afterflow-gd](https://github.com/afterflow-gd)
 
-[source](https://github.com/afterflow-gd/afterflow)
+Afterflow is a Geode mod for Geometry Dash that corrects your inputs to their intended positions, whether you click too early or too late. (Cheat)
 
-## find me
+With over 8,500 members in its Discord server, Afterflow is arguably one of the biggest projects I've worked on. As of now, the project has approximately 30 stars and 40 forks on GitHub.
 
-- github: [prsevend](https://github.com/prsevend)
-- tiktok: [@prsevend](https://www.tiktok.com/@prsevend)
-- discord: [sevend](https://discord.com/users/1551544247008886785)
+## Miscellaneous
+
+I also enjoy working on other projects, such as:
+
+- **shellfetch:** A Fastfetch/Neofetch-inspired system information tool for a-Shell on iOS & iPadOS.
+- **sidestorewasm:** A fork of [baristore](https://github.com/barismd/baristore) by barismd that allows you to sideload apps without needing a PC. All you need is an iOS device running iOS 14 or later with a-Shell installed. (I basically wanted to make sidestore -> wasm/a-shell without needing a computer on installation.)
