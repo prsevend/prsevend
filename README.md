@@ -8,7 +8,7 @@ Hi, My name is prsevend, also known as sevend or flsyze. I'm a high school devel
 
 Afterflow is a Geode mod for Geometry Dash that corrects your inputs to their intended positions, whether you click too early or too late. (Cheat)
 
-With over **10k+** members in its Discord server, Afterflow is arguably one of the biggest projects I've worked on. As of now, the project has approximately 30 stars and 40 forks on GitHub.
+With over **10k+** members in its Discord server, Afterflow is arguably one of the biggest projects I've worked on. As of now, the project has approximately 45 stars and 50 forks on GitHub.
 
 ## Miscellaneous
 
