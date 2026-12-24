@@ -1,6 +1,6 @@
 # sevend
 
-Hi, My name is prsevend, also known as sevend or flsyze. I'm a high school developer who enjoys building things for fun.
+Hi, My name is prsevend, also known as sevend or flsyze.
 
 ## Afterflow
 
